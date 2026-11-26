@@ -1,0 +1,45 @@
+WoW Forever (Dungeons)
+	
+Versión extendida del addon Dungeon Journal, con mas información y mejor explicada	
+
+
+Una vista en mosaico de las miniaturas de las mazmorras, con una breve descripción al pasar el mouse sobre ella. o al clicar que aparezca la informacion en una division en el centro, y difumine el fondo, con filtros por niveles.
+
+		
+		mazmorra (10 - 30) -> (30 - 50) -> (50 - 60)
+			bosses ( mecanicas, tablas de loot etc)
+			walkthrought ( guia de la mazmorra + video )
+	
+
+	npc, imagen + localizacion/faccion/quest-dungeon
+	/imagenes 
+
+
+
+
+
+Legend of Zelda Ocarina of Time < remaster >
+
+Muy parecido a una wiki del juego
+	
+	Walktrhought
+		
+		Lore y razas 
+	  	Npcs (lore + curiosirades/referencias)
+
+	    Templos, Dungeons y minidungeons >( Lore )
+		guia
+		Bosses ( Lore + resumen del encuentro)
+		Minibosses (  info general, imagen
+		Enemigos ( info general + entradas de navi, imagen)
+		
+	Objetos ( Secciones de objetos por categoria)
+		Entrada especial a.....La espada maestra
+		Entrada especial a.....La lupa de la verdad
+		Entrada especial a.....Los tipos de flechas
+		Entrada especial a.....Canciones de la Ocarina
+		Entrada especial a.....Botella de cristal vacia.
+	
+		
+			
+			
