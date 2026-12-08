@@ -12,6 +12,7 @@
         .modal-fondo {
             position: fixed;
             top: 0; left: 0;
+            z-index: 1000;
             width: 100vw; height: 100vh;
             background: rgba(0, 0, 0, 0.4); /* Fondo sutil */
             display: flex;
@@ -24,12 +25,36 @@
             transition: opacity 0.2s;
         }
 
-        /* La imagen pequeña centrada */
-        .modal-fondo img {
-            width: 300px; /* Define el tamaño exacto aquí */
-            height: auto;
-            border-radius: 6px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        /* El panel de contenido centrado */
+        .modal-contenido {
+            position: relative;
+            z-index: 1;
+            box-sizing: border-box;
+            width: min(700px, 90vw);
+            max-height: 80vh;
+            overflow-y: auto;
+            padding: 25px 30px;
+            background-color: #000f08;
+            color: #f7f7f7;
+            border: 1px solid #034129;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        .modal-contenido h3 {
+            margin: 0 0 10px;
+            color: #f7f7f7;
+        }
+
+        .modal-contenido .modal-boton {
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        /* Capa invisible que cierra el modal al hacer clic fuera */
+        .modal-cerrar {
+            position: absolute;
+            inset: 0;
         }
 
         /* Muestra el modal al hacer clic */
@@ -177,11 +202,11 @@
         <p>
             Esta mole inflige mucho daño y cuenta con una sola abilidad <b>(NockAway)</b>,
             esta habilidad inflige una gran cantidad de daño instantáneo y reduce la amenaza del objetivo,
-            ademas de mandarlo a volar.
+            además de mandarlo a volar.
             <br>
             El tanque puede ser "oneshoteado" al recibir este ataque,
-            para impedir que el jefe lance esta habilidad se pueden usar stuns, los meles deben
-            evitar estar enfrente ya que es capaz de hacer cleave, ademas de provocar mas paradas por parte del boss.
+            para impedir que el jefe lance esta habilidad se pueden usar stuns, los melees deben
+            evitar estar enfrente ya que es capaz de hacer cleave, además de provocar más paradas por parte del boss.
         </p>
 
 
@@ -198,19 +223,19 @@
             </thead>
             <tbody>
                 <tr>
-                    <td><a class="blue" href="#popup"> Rebanadora de gancho de carne </a></td>
+                    <td><a class="blue" href="#popup-rebanadora"> Rebanadora de gancho de carne </a></td>
                     <td>33%</td>
                 </tr>
                 <tr>
-                    <td class="blue"> Resto de piel de abominación </td>
+                    <td><a class="blue" href="#popup-resto"> Resto de piel de abominación </a></td>
                     <td>33%</td>
                 </tr>
                 <tr>
-                    <td class="blue"> Huesos de abominación </td>
+                    <td><a class="blue" href="#popup-huesos"> Huesos de abominación </a></td>
                     <td>33%</td>
                 </tr>
                 <tr>
-                    <td>Cabeza abobinable </td>
+                    <td><a href="#popup-cabeza">Cabeza abobinable </a></td>
                     <td>100%</td>
                 </tr>
             </tbody>
@@ -218,9 +243,141 @@
         <br>
         <a class="yellow" href="../index.html">Volver al inicio</a>
     </section>
-     <a href="#" id="popup" class="modal-fondo">
-        <img src="../imagenes/location.png" alt="Vista previa">
-    </a>
+    <div id="popup-rebanadora" class="modal-fondo">
+        <a href="#!" class="modal-cerrar" aria-label="Cerrar"></a>
+        <div class="modal-contenido">
+            <h3>Loot Table</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Objeto</th>
+                        <th>Probabilidad de drop</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="blue"> Rebanadora de gancho de carne </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Resto de piel de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Huesos de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td>Cabeza abobinable </td>
+                        <td>100%</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a class="yellow modal-boton" href="#!">Cerrar</a>
+        </div>
+    </div>
+
+    <div id="popup-resto" class="modal-fondo">
+        <a href="#!" class="modal-cerrar" aria-label="Cerrar"></a>
+        <div class="modal-contenido">
+            <h3>Loot Table</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Objeto</th>
+                        <th>Probabilidad de drop</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="blue"> Rebanadora de gancho de carne </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Resto de piel de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Huesos de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td>Cabeza abobinable </td>
+                        <td>100%</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a class="yellow modal-boton" href="#!">Cerrar</a>
+        </div>
+    </div>
+
+    <div id="popup-huesos" class="modal-fondo">
+        <a href="#!" class="modal-cerrar" aria-label="Cerrar"></a>
+        <div class="modal-contenido">
+            <h3>Loot Table</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Objeto</th>
+                        <th>Probabilidad de drop</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="blue"> Rebanadora de gancho de carne </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Resto de piel de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Huesos de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td>Cabeza abobinable </td>
+                        <td>100%</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a class="yellow modal-boton" href="#!">Cerrar</a>
+        </div>
+    </div>
+
+    <div id="popup-cabeza" class="modal-fondo">
+        <a href="#!" class="modal-cerrar" aria-label="Cerrar"></a>
+        <div class="modal-contenido">
+            <h3>Loot Table</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Objeto</th>
+                        <th>Probabilidad de drop</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="blue"> Rebanadora de gancho de carne </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Resto de piel de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td class="blue"> Huesos de abominación </td>
+                        <td>33%</td>
+                    </tr>
+                    <tr>
+                        <td>Cabeza abobinable </td>
+                        <td>100%</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a class="yellow modal-boton" href="#!">Cerrar</a>
+        </div>
+    </div>
 </body>
 
 </html>
