@@ -25,6 +25,11 @@
                 text-decoration: none;
                 color: inherit;
             }
+
+            a:hover{
+
+         text-shadow: 0px 0px 15px #2df1b0;
+    }
         }
 
         header {
@@ -38,6 +43,7 @@
         }
 
         header h1 {
+            text-shadow: 0px 0px 10px #89d4a2;
             margin: 10px 0;
             color: #f7f7f7;
         }
@@ -45,6 +51,8 @@
         header p {
             margin: 5px 0;
         }
+
+        body
 
         header ul {
             list-style-type: none;
@@ -76,6 +84,39 @@
 
         }
 
+        .box {
+            width: auto;
+            padding: 15px;
+        }
+
+        .p-box {
+            padding-top: 30px;
+        }
+
+        .img-float {
+            float: right;
+            width: 100%;
+            max-width: 200px;
+            margin: 10px 10px 0px 30px;
+            text-align: center;
+        }
+
+        .img-float img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 15%;
+        }
+
+        .img-float a {
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        .clear-float {
+            clear: both;
+        }
+
         table {
             width: 100%;
             border-collapse: collapse;
@@ -83,7 +124,7 @@
             border: 1px solid #034129;
         }
 
-        th,
+
         td {
             padding: 11px 9px;
             text-align: left;
@@ -131,9 +172,8 @@
 
         .contenedor-minireproductor {
             max-width: 560px;
-            /* Ancho máximo del minireproductor */
-            margin: 50px auto;
-            text-align: center;
+            margin: auto;
+           
         }
 
         iframe {
@@ -141,54 +181,7 @@
             height: 315px;
             border: none;
             border-radius: 8px;
-            /* Bordes redondeados */
-            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
-        }
-
-
-
-        /* Esto si lo hizo la ia, mejor no tocar */
-
-        .modal-fondo {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            background: rgba(0, 0, 0, 0.4);
-            /* Fondo sutil */
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            /* Oculto por defecto */
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.2s;
-        }
-
-        /* La imagen pequeña centrada */
-        .modal-fondo img {
-            width: 300px;
-            /* Define el tamaño exacto aquí */
-            height: auto;
-            border-radius: 6px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-        }
-
-        /* Muestra el modal al hacer clic */
-        .modal-fondo:target {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
+            box-shadow: 3px 5px 10px #2df1b0;
         }
     </style>
 </head>
@@ -208,19 +201,22 @@
     <section style="background-image: url(imagenes/entrance.jpg);" id="Section 1">
 
         <h2> Vista general </h2>
-        <p>
-            Las Ruinas de Lordaeron, cuya entrada está justo en la entrada de Entrañas,
-            es una de las nuevas mazmorras disponibles para los primeros niveles en World of Warcraft Forever,
-            junto con Hall of Thanes en Forjaz.
-        </p>
-        <p>
-            En esencia los jugadores deben entrar para acabar con
-            las fuerzas remanentes de la plaga en los claros de Tirisfal.
-        </p>
-        <img src="imagenes/location.png" width="200" height="200">
-        <p>
-            <a href="imagenes/map_tirisfal.jpg" target="_blank"> Claros de Tirisfal </a>
-        </p>
+        <div class="box" style="font-size: medium;">
+            <div class="img-float" style="font-size: xx-small;">
+                <img src="imagenes/location.png" width="300" height="300">
+                <a class="yellow" href="imagenes/map_tirisfal.jpg" target="_blank"> Claros de Tirisfal </a>
+            </div>
+            <p class="p-box">
+                Las Ruinas de Lordaeron, cuya entrada está justo en la entrada de Entrañas,
+                es una de las nuevas mazmorras disponibles para los primeros niveles en World of Warcraft Forever,
+                junto con Hall of Thanes en Forjaz.
+            </p>
+            <p>
+                En esencia los jugadores deben entrar para acabar con
+                las fuerzas remanentes de la plaga en los claros de Tirisfal.
+            </p>
+            <div class="clear-float"></div>
+        </div>
     </section>
 
     <section id="Section 2">
@@ -229,7 +225,7 @@
             <thead>
                 <tr>
                     <th>Quest</th>
-                    <th>Nivel</th>
+                    <th style="padding-right: 20px;">Nivel</th>
                     <th>Facción</th>
                     <th>Empieza</th>
                 </tr>
@@ -237,61 +233,61 @@
 
             <tbody>
                 <tr>
-                    <td class="yellow"> The Wrath of Rath'mael</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/es/quest=92422/la-c%C3%B3lera-de-rathmael" target="_blank"> The Wrath of Rath'mael</a></td>
                     <td class="nivel">15</td>
                     <td class="faccionH">H</td>
                     <td>
                         <span class="location">Tirisfal Glades</span> -
-                        <span class="yellow">Deathguard Kristof</span>
+                        <span ><a class="yellow" href="https://www.wowhead.com/forever/es/npc=251001/guardia-de-la-muerte-kristof" target="_blank">Deathguard Kristof"</a></span>
                     </td>
                 </tr>
 
                 <tr>
-                    <td class="yellow"> A Frightened Request</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/quest=92401/a-frightened-request" target="_blank"> A Frightened Request</a></td>
                     <td class="nivel">15</td>
                     <td class="faccionH">H</td>
                     <td>
                         <span class="location">Silverpine Forest</span>,
                         The Sepulcher -
-                        <span class="yellow">Tabitha Heartweaver</span>
+                        <span> <a class="yellow" href="https://www.wowhead.com/forever/es/npc=250686/tabitha-tejecorazón" target="_blank">Tabitha Heartweaver</a></span>
                     </td>
                 </tr>
 
                 <tr>
-                    <td class="yellow"> Light's Justice</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/quest=92421/lights-justice" target="_blank"> Light's Justice</a></td>
                     <td class="nivel">15</td>
                     <td class="faccionH">H</td>
                     <td>
                         <span class="location">Undercity</span>,
                         The Apothecarium -
-                        <span class="yellow">Morbin Lightbane</span>
+                        <span> <a class="yellow" href="https://www.wowhead.com/forever/npc=266484/morbin-lightbane" target="_blank">Morbin Lightbane</a></span>
                     </td>
                 </tr>
 
                 <tr>
-                    <td class="yellow"> The New Plague</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/es/quest=95216/la-nueva-peste" target="_blank"> The New Plague</a></td>
                     <td class="nivel">15</td>
                     <td class="faccionH">H</td>
                     <td>
                         <span class="location">Undercity</span>,
                         The Apothecarium -
-                        <span class="yellow">Theodore Griffs</span>
+                        <span> <a class="yellow" href="https://www.wowhead.com/forever/es/npc=11835/theodore-griffs" target="_blank">Theodore Griffs</a></span>
                     </td>
                 </tr>
 
                 <tr>
-                    <td class="yellow"> Unending Torment</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/quest=97288/unending-torment" target="_blank"> Unending Torment</a></td>
                     <td class="nivel">16</td>
                     <td class="faccionH">H</td>
                     <td>
                         <span class="location">The Ruins of Lordaeron</span>,
                         King's Alley -
-                        <span> <a href="subsections/the_baron.html" class="yellow">The Baron</span>
+                        <span> <a href="subsections/the_baron.html" class="yellow" target="_blank">The Baron</span>
                     </td>
                 </tr>
 
                 <tr>
-                    <td class="yellow">[Secret quest] Crest of Lordaeron </td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/quest=95204/crest-of-lordaeron" target="_blank">[Secret quest] Crest of Lordaeron </a></td>
                     <td class="nivel">14</td>
                     <td class="faccionN">
                         <span style="color: #2886bd;">A</span>
@@ -305,18 +301,19 @@
                 </tr>
 
                 <tr>
-                    <td class="yellow"> Abominable Creatures</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/quest=95250/abominable-creatures" target="_blank"> Abominable Creatures</a></td>
                     <td class="nivel">16</td>
                     <td class="faccionA">A</td>
                     <td>
                         <span class="location">The Ruins of Lordaeron</span>,
                         Dungeon Entrance -
-                        <span> <a class="yellow" href="#truman"> Captain Truman </a></span>
+                        <span> <a class="yellow" href="https://www.wowhead.com/forever/npc=265701/captain-truman">
+                                Captain Truman </a></span>
                     </td>
                 </tr>
 
                 <tr>
-                    <td class="yellow"> Bloodied Insignia</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/es/quest=95195/la-insignia-ensangrentada" target="_blank"> Bloodied Insignia</a></td>
                     <td class="nivel">16</td>
                     <td class="faccionA">A</td>
                     <td>
@@ -326,12 +323,12 @@
                 </tr>
 
                 <tr>
-                    <td class="yellow"> Remember That I Love You</td>
+                    <td class="yellow"> <a class="yellow" href="https://www.wowhead.com/forever/quest=92415/remember-that-i-love-you" target="_blank"> Remember That I Love You</a></td>
                     <td class="nivel">15</td>
                     <td class="faccionA">A</td>
                     <td>
                         <span class="location">The Ruins of Lordaeron, </span>
-                        <span> <a href="subsections/rath´mael.html" class="yellow">Rath'mael</a></span>
+                        <span> <a href="subsections/rath´mael.html" class="yellow" target="_blank">Rath'mael</a></span>
                     </td>
                 </tr>
             </tbody>
@@ -339,16 +336,20 @@
     </section>
 
     <section id="Section 3">
+
+
         <h2> Encuentros </h2>
-        <div style="font-size: 30px;">
+        <div style="font-size: medium">
             <p>
                 Los enemigos en esta mazmorra son en su mayoría no muertos
                 a excepción de las arañas al sur de la instancia.
                 <br>
-            <p>
-                Hay un total de 6 nuevos jefes y un rare.
             </p>
-            </p>
+
+           <details>
+            
+            <summary>Hay un total de 6 nuevos jefes y un rare.</summary>
+            
             <ul>
                 <li class="yellow"><a href="subsections/witherfang.html"> Whitherfang </a></li>
                 <li class="yellow"><a href="subsections/the_baron.html"> The Baron </a></li>
@@ -358,11 +359,10 @@
                 <li class="yellow"><a href="subsections/rath´mael.html"> Rath´mael </a></li>
                 <br>
                 <li> Lordaeron Captain </li>
-            </ul>
-            <a href="#" id="truman" class="modal-fondo">
-                <img src="npcs/Truman.png" alt="Vista previa">
-                /* No funciona como deberia */
-            </a>
+            </ul></details>
+        </div>
+                
+
     </section>
 
     <section style="color: #f7f7f7;" id="Section 4">
@@ -370,15 +370,21 @@
         <div class="contenedor-minireproductor">
             <iframe src="https://www.youtube.com/embed/UvXlahg9ywk" title="Reproductor de YouTube"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen>
+                allowfullscreen></iframe>
         </div>
 
+        <a class="yellow" href="#Index">Volver arrriba</a>
 
     </section>
 
+    
+
+        
+    
 
 
 
 </body>
+
 
 </html>

@@ -17,6 +17,11 @@ body {
         text-decoration: none;
         color: inherit;
     }
+
+    a:hover {
+
+        text-shadow: 0px 0px 15px #2df1b0;
+    }
 }
 
 header {
@@ -25,17 +30,19 @@ header {
     text-align: center;
 }
 
-header img {
-    border-radius: 50%;
-}
-
 header h1 {
+
+    text-shadow: 0px 0px 10px #89d4a2;
     margin: 10px 0;
     color: #f7f7f7;
 }
 
 header p {
     margin: 5px 0;
+}
+
+body p{
+    font-size: medium;
 }
 
 header ul {
@@ -74,7 +81,7 @@ table {
     border: 1px solid #034129;
 }
 
-th,
+
 td {
     padding: 11px 9px;
     text-align: left;
@@ -118,4 +125,30 @@ th {
 
 .green {
     color: #1cc546;
+}
+
+.box {
+    width: auto;
+    padding: 15px;
+    
+}
+
+.p-box{
+    padding-top: 30px;
+}
+
+.img-float {
+    float: right;
+
+
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 10px 10px 0px 30px;
+    border-radius: 15%;
+}
+
+.clear-float {
+    clear: both;
 }
